@@ -4,6 +4,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Speccify</title>
     <item>
+      <title>1.0.0-rc37</title>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-rc37</sparkle:shortVersionString>
+      <speccify:generation>1</speccify:generation>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://raw.githubusercontent.com/mhennemeyer/speccify-releases/native-mac-arm64/Speccify-Mac-1.0.0-rc37-37.zip" type="application/octet-stream" length="8395416" sparkle:edSignature="wOy1USU+8ekdtP5IKP7MoqgEwE+r2jAqRoBeMMdccIPcYQKEWLWjmTrNB40dhpOTLa/UiklbY7pFzkO9d2SsDw=="></enclosure>
+    </item>
+    <item>
       <title>1.0.0-rc36</title>
       <sparkle:version>36</sparkle:version>
       <sparkle:shortVersionString>1.0.0-rc36</sparkle:shortVersionString>
@@ -21,6 +29,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: JnA+s+7SeQfBVEY7LpHvTf4feDrY7oanctnvhBE6DoV2CekeUqKJGPmwyIoyxB/8yft/+Q9GQYF5JxtXsbdFAg==
-length: 1694
+edSignature: FkCvWuIPMBtaEZcLGRJ5d0CXrxV7hsxglYgEZOgPoVi3YqE5+o0f8PWPRSVOSBojyRdzJ4HW+FiHVnr+WvcOAA==
+length: 2298
 -->
