@@ -4,6 +4,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Speccify for Mac</title>
     <item>
+      <title>Speccify 1.0.0-rc53</title>
+      <sparkle:shortVersionString>1.0.0-rc53</sparkle:shortVersionString>
+      <sparkle:version>70</sparkle:version>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>rc</sparkle:channel>
+      <enclosure url="https://github.com/mhennemeyer/speccify-releases/releases/download/v1.0.0-rc53/Speccify_1.0.0-rc53_macos-arm64.zip" length="52273434" type="application/octet-stream" sparkle:edSignature="I+hHRt+sx0i2be1IO4XUiOZ/nSUW5JB4uoZYq8qjPBjyk/lSAb6W+wCvcabUsfeYUOJaZLou8cvEASvY+qN/Ag=="></enclosure>
+    </item>
+    <item>
       <title>Speccify 1.0.0-rc52</title>
       <sparkle:shortVersionString>1.0.0-rc52</sparkle:shortVersionString>
       <sparkle:version>69</sparkle:version>
@@ -85,6 +93,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: iLV2l1zIA+iIkPIKE54f/DhwcQHCcZ582pI9sLX6mfp+DQVXhWkwk/+5gMJ187QYdc/q2/keUUT4QTyPGFSLDg==
-length: 6546
+edSignature: +mIEwoqPSG0G1LxmTieYhGTBo7QK7JnT5uVhvXkouJg4Fll7p3uNWUkxwoIYRzAmwGoYJ9BD7lRbnrPRnC71Dg==
+length: 7156
 -->
